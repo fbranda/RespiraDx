@@ -1,9 +1,5 @@
 # RespiraDx
 
-Dissociation Between Biological Reproducibility and Diagnostic Transportability of Host Transcriptomic Signatures for Bacterial Coinfection in Respiratory Infections.
-
-Research-only computational evaluation framework; not a clinical diagnostic tool. The original model's external validation failed. All alternative representation, association, functional and domain-gate analyses were post hoc. See the manuscript and step READMEs for limitations.
-
 ## Setup
 Python 3.13.5 was used for the main analysis. Install dependencies in a virtual environment:
 
