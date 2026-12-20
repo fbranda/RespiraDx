@@ -1,0 +1,94 @@
+{
+  "predict_unadjusted_all": {
+    "n": 451,
+    "positive": 55,
+    "df": 449,
+    "design": [
+      "intercept",
+      "bacterial_component"
+    ]
+  },
+  "predict_stratified_primary": {
+    "n": 376,
+    "positive": 55,
+    "df": 370,
+    "design": [
+      "intercept",
+      "bacterial_component",
+      "stratum:Australia|GSE282464",
+      "stratum:Czech Republic|GSE217948",
+      "stratum:France|GSE217948",
+      "stratum:France|GSE282464"
+    ]
+  },
+  "predict_unadjusted_overlap": {
+    "n": 376,
+    "positive": 55,
+    "df": 374,
+    "design": [
+      "intercept",
+      "bacterial_component"
+    ]
+  },
+  "predict_stratified_demographic": {
+    "n": 369,
+    "positive": 54,
+    "df": 361,
+    "design": [
+      "intercept",
+      "bacterial_component",
+      "stratum:Australia|GSE282464",
+      "stratum:Czech Republic|GSE217948",
+      "stratum:France|GSE217948",
+      "stratum:France|GSE282464",
+      "Gender:Male",
+      "age_years"
+    ]
+  },
+  "predict_stratified_qc": {
+    "n": 373,
+    "positive": 55,
+    "df": 367,
+    "design": [
+      "intercept",
+      "bacterial_component",
+      "stratum:Australia|GSE282464",
+      "stratum:Czech Republic|GSE217948",
+      "stratum:France|GSE217948",
+      "stratum:France|GSE282464"
+    ]
+  },
+  "rank_predict_stratified": {
+    "n": 376,
+    "positive": 55,
+    "df": 370,
+    "design": [
+      "intercept",
+      "bacterial_component",
+      "stratum:Australia|GSE282464",
+      "stratum:Czech Republic|GSE217948",
+      "stratum:France|GSE217948",
+      "stratum:France|GSE282464"
+    ]
+  },
+  "rank_GSE60244_coinfection": {
+    "n": 96,
+    "positive": 25,
+    "df": 92,
+    "design": [
+      "intercept",
+      "bacterial_component",
+      "gender:M",
+      "age"
+    ]
+  },
+  "rank_GSE261482_definite": {
+    "n": 37,
+    "positive": 31,
+    "df": 35,
+    "design": [
+      "intercept",
+      "bacterial_component"
+    ]
+  }
+}

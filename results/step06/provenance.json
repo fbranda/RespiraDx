@@ -1,0 +1,16 @@
+{
+  "input": "RespiraDx_STEP06.zip",
+  "sha256": "17ac93cf30b0990b4a79cb7474b1caed3cd4aca425d66a53512e2991879f293d",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "common_genes": 17593,
+  "tested_genes": 12185,
+  "library_sizes": {
+    "min": 6097333.0,
+    "max": 202378473.0
+  }
+}

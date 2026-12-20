@@ -1,0 +1,34 @@
+model,site,gse,n,positive,pairs,AUROC
+random_forest_fixed,Australia,GSE217948,81,6,450,0.7088888888888889
+random_forest_fixed,Australia,GSE282464,145,6,834,0.6498800959232615
+random_forest_fixed,Czech Republic,GSE217948,42,16,416,0.6153846153846154
+random_forest_fixed,Czech Republic,GSE282464,1,0,0,
+random_forest_fixed,France,GSE217948,22,12,120,0.6916666666666667
+random_forest_fixed,France,GSE282464,86,15,1065,0.7295774647887324
+random_forest_fixed,Indonesia,GSE217948,18,0,0,
+random_forest_fixed,Indonesia,GSE282464,51,0,0,
+random_forest_fixed,Singapore,GSE217948,2,0,0,
+random_forest_fixed,Singapore,GSE282464,2,0,0,
+random_forest_fixed,Unknown,GSE282464,1,0,0,
+rank_logistic,Australia,GSE217948,81,6,450,0.6711111111111111
+rank_logistic,Australia,GSE282464,145,6,834,0.6330935251798562
+rank_logistic,Czech Republic,GSE217948,42,16,416,0.6177884615384616
+rank_logistic,Czech Republic,GSE282464,1,0,0,
+rank_logistic,France,GSE217948,22,12,120,0.6583333333333333
+rank_logistic,France,GSE282464,86,15,1065,0.6938967136150235
+rank_logistic,Indonesia,GSE217948,18,0,0,
+rank_logistic,Indonesia,GSE282464,51,0,0,
+rank_logistic,Singapore,GSE217948,2,0,0,
+rank_logistic,Singapore,GSE282464,2,0,0,
+rank_logistic,Unknown,GSE282464,1,0,0,
+site_accession_only,Australia,GSE217948,81,6,450,0.4488888888888889
+site_accession_only,Australia,GSE282464,145,6,834,0.34472422062350117
+site_accession_only,Czech Republic,GSE217948,42,16,416,0.35096153846153844
+site_accession_only,Czech Republic,GSE282464,1,0,0,
+site_accession_only,France,GSE217948,22,12,120,0.25
+site_accession_only,France,GSE282464,86,15,1065,0.46150234741784046
+site_accession_only,Indonesia,GSE217948,18,0,0,
+site_accession_only,Indonesia,GSE282464,51,0,0,
+site_accession_only,Singapore,GSE217948,2,0,0,
+site_accession_only,Singapore,GSE282464,2,0,0,
+site_accession_only,Unknown,GSE282464,1,0,0,

@@ -1,0 +1,14 @@
+{
+  "reference": "GENCODE v44 GRCh38",
+  "mapping": "unique exact gene symbol, median probe aggregation",
+  "feature_universe": "shared protein-coding gene IDs",
+  "rank_method": "(average rank - 0.5) / number of genes",
+  "sha256": {
+    "results/cohort_audit/predict_patient_manifest.csv": "b07cda32233d08c8f44c217335503a2ab25888b6f2495b43a6fbe2c27a4a8823",
+    "data/raw/gencode.v44.annotation.gtf.gz": "01f817afed65feee863361b4baf30a95e722ee5c5d508ff77b04106ef7ba20d3",
+    "data/raw/GPL10558.annot.gz": "c914fdbe1130906ce3b9c97f5a75280591c89c617c168fb687c641f683e76b45",
+    "data/raw/GSE60244_series_matrix.txt.gz": "c88339a61006fe9a7e7ae4929eefa458fd6680770124c0ac086ccfce8c52434c",
+    "data/raw/GSE261482_Counts_raw_data.csv.gz": "e679915d2bb2b1a948379422707e60903fd526c4cef73e735db09a6a04db971a",
+    "data/raw/GSE261482_series_matrix.txt.gz": "d73ddf065ea5f405239699454e6d2a78173c94ef77383380bd42135cc88c15bd"
+  }
+}

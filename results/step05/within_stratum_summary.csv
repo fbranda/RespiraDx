@@ -1,0 +1,4 @@
+model,strata,comparable_pairs,within_stratum_AUROC
+random_forest_fixed,5,2885,0.6852686308492201
+rank_logistic,5,2885,0.6603119584055459
+site_accession_only,5,2885,0.40103986135181974

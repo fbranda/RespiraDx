@@ -1,0 +1,5 @@
+experiment,n,positive,median_distance,cutoff,flagged,flagged_positive,flagged_negative
+development_in_sample,451,55,0.7736632431250213,1.7353838887753992,23,0,23
+external_coinfection,96,25,6.757686069988528,1.7353838887753992,96,25,71
+external_any_bacterial,118,47,6.4231807421644085,1.7353838887753992,118,47,71
+pediatric_definite,37,31,1.445547587197255,1.7353838887753992,9,6,3

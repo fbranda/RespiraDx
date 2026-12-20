@@ -1,0 +1,28 @@
+{
+  "sample_counts": {
+    "PREDICT_rank": [
+      376,
+      55
+    ],
+    "adult_rank": [
+      96,
+      25
+    ],
+    "pediatric_rank": [
+      37,
+      31
+    ]
+  },
+  "input_sha256": {
+    "RespiraDx_STEP07.zip": "e77d9b4a0e0cb8943a3efe8cb00bee6b29f6f149132a380efe31f9bae8469f30",
+    "RespiraDx_STEP03.zip": "40c12f3f2f1be456328df7a2ed638f9a7723ce9e4c07d746f654d61a2aee4365",
+    "RespiraDx_STEP06_results.zip": "d37dfb80c02113c0fcba1fd64a649f70ffe61e7f4a70308236316b5eae5c88f6"
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "seed": 20261220,
+  "permutations": 3000
+}

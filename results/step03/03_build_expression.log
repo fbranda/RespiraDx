@@ -1,0 +1,38 @@
+GENCODE unique gene-symbol pairs: 60885
+GPL10558 mapped probes: 29190 genes: 19252
+Read PREDICT-19 samples: 100
+Read PREDICT-19 samples: 200
+Read PREDICT-19 samples: 300
+Read PREDICT-19 samples: 400
+Read PREDICT-19 samples: 500
+PREDICT common count matrix: (60666, 567)
+GSE60244 mapped expression: (19252, 158)
+GSE261482 count matrix: (58233, 177)
+Common protein-coding genes: 17593
+predict label counts:
+ diagnostic_group
+viral              396
+healthy_control     72
+bacterial_viral     55
+sepsis_proxy        23
+fungal_mixed        21
+GSE60244 label counts:
+ diagnostic_group
+viral              71
+healthy_control    40
+bacterial_viral    25
+bacterial          22
+GSE261482 label counts:
+ diagnostic_group
+probable_bacterial    57
+unknown               43
+healthy_control       38
+bacterial             31
+viral                  6
+probable_viral         2
+
+    cohort  samples  native_genes  shared_genes  shared_zero_fraction  shared_negative_fraction
+  predict      567         60666         17593              0.201536                  0.000000
+ GSE60244      158         19252         17593              0.000003                  0.281967
+GSE261482      177         58233         17593              0.231457                  0.000000
+EXPRESSION HARMONIZATION COMPLETED

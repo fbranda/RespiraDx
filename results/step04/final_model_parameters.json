@@ -1,0 +1,8 @@
+{
+  "k": 25,
+  "C": 0.1,
+  "logistic_intercept": -2.81988891692623,
+  "calibration_slope": 0.7894945289176916,
+  "calibration_intercept": -0.30625436706997716,
+  "threshold": 0.04842019628767792
+}

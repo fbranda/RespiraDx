@@ -1,0 +1,10 @@
+contrast,collection,tested,significant_collection,significant_all
+PREDICT_rank,GO_BP,3467,1084,1081
+PREDICT_rank,Hallmark,49,19,17
+PREDICT_rank,Reactome,963,286,288
+adult_rank,GO_BP,3467,4,4
+adult_rank,Hallmark,49,1,0
+adult_rank,Reactome,963,0,0
+pediatric_rank,GO_BP,3467,0,0
+pediatric_rank,Hallmark,49,0,0
+pediatric_rank,Reactome,963,0,0

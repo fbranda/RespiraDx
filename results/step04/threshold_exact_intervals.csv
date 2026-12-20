@@ -1,0 +1,25 @@
+experiment,model,metric,successes,denominator,lower,upper
+nested_5fold,rank_logistic,sensitivity,50,55,0.8004603842294991,0.9698191321541868
+nested_5fold,rank_logistic,specificity,152,396,0.3357031421593888,0.43372371179965835
+nested_5fold,random_forest_fixed,sensitivity,4,55,0.020170533353229988,0.1758675352839683
+nested_5fold,random_forest_fixed,specificity,385,396,0.9508422586388228,0.98605360675203
+nested_5fold,site_accession_only,sensitivity,0,55,0.0,0.0648707608254246
+nested_5fold,site_accession_only,specificity,396,396,0.990727901324717,1.0
+heldout_country_Australia,rank_logistic,sensitivity,9,12,0.4281415381218108,0.9451393554720072
+heldout_country_Australia,rank_logistic,specificity,115,214,0.4681257409973581,0.6055906266844466
+heldout_country_Czech Republic,rank_logistic,sensitivity,15,16,0.697679261565468,0.9984188882772341
+heldout_country_Czech Republic,rank_logistic,specificity,3,27,0.02352745438085398,0.291586924273552
+heldout_country_France,rank_logistic,sensitivity,26,27,0.8102943825869554,0.9990627429080553
+heldout_country_France,rank_logistic,specificity,1,81,0.00031251668715382954,0.06687562093221079
+heldout_accession_GSE217948,rank_logistic,sensitivity,32,34,0.8032267906644245,0.9927950825609503
+heldout_accession_GSE217948,rank_logistic,specificity,16,131,0.07145012138342927,0.19075586780683998
+heldout_accession_GSE282464,rank_logistic,sensitivity,18,21,0.636576012983019,0.9695110323784845
+heldout_accession_GSE282464,rank_logistic,specificity,101,265,0.3223950707413603,0.4425598624305829
+external_coinfection,rank_logistic,sensitivity,0,25,0.0,0.1371851715307125
+external_coinfection,rank_logistic,specificity,71,71,0.9493705920455963,1.0
+external_any_bacterial,rank_logistic,sensitivity,0,47,0.0,0.07548573369105858
+external_any_bacterial,rank_logistic,specificity,71,71,0.9493705920455963,1.0
+pediatric_definite,rank_logistic,sensitivity,18,31,0.39075922249209244,0.7545240492613484
+pediatric_definite,rank_logistic,specificity,3,6,0.11811724875702521,0.8818827512429748
+pediatric_probable,rank_logistic,sensitivity,36,57,0.4934470331353673,0.7555359944741882
+pediatric_probable,rank_logistic,specificity,1,2,0.01257911709342505,0.9874208829065749

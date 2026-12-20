@@ -1,0 +1,5 @@
+comparison,spearman_all,primary_fdr_genes,same_sign_among_primary_fdr,also_fdr005
+predict_unadjusted_all,0.9670094549495147,7135,7135,7020
+predict_unadjusted_overlap,0.9690487354416798,7135,7134,6958
+predict_stratified_demographic,0.986405252468928,7135,7135,5773
+predict_stratified_qc,0.9993114551900959,7135,7135,6946
